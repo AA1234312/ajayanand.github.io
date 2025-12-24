@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ajay Anand, PhD — Bio</title>
+  <meta name="description" content="Ajay Anand, PhD — Professor of Data Science; Deputy Director, Goergen Institute for Data Science & AI." />
+  <style>
+    :root{
+      --bg:#0b1220; --card:#101a30; --text:#e7eefc; --muted:#a8b6d6;
+      --line:rgba(231,238,252,.12); --accent:#7aa7ff; --accent2:#7dffcf;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 16px;
+      --max: 1040px;
+      --pad: clamp(16px, 3.5vw, 28px);
+      --h1: clamp(28px, 4vw, 44px);
+      --h2: clamp(18px, 2.4vw, 24px);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans";
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 15% -10%, rgba(122,167,255,.25), transparent 55%),
+        radial-gradient(900px 500px at 85% 0%, rgba(125,255,207,.18), transparent 55%),
+        linear-gradient(180deg, #070b14, var(--bg));
+      line-height:1.55;
+    }
+    a{color:var(--text); text-decoration:none}
+    a:hover{color:white}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px var(--pad) 64px}
+    .topbar{
+      display:flex; align-items:center; justify-content:space-between; gap:16px;
+      position:sticky; top:0; z-index:20;
+      backdrop-filter: blur(10px);
+      background: rgba(7,11,20,.55);
+      border-bottom: 1px solid var(--line);
+      padding: 14px var(--pad);
+      margin: 0 calc(var(--pad) * -1) 24px;
+    }
+    .brand{display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.2px}
+    .dot{width:10px; height:10px; border-radius:999px; background:linear-gradient(135deg,var(--accent),var(--accent2))}
+    nav{display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end}
+    nav a{
+      padding:8px 10px; border:1px solid transparent; border-radius:999px;
+      color:var(--muted); font-weight:650; font-size:14px;
+    }
+    nav a:hover{border-color:var(--line); color:var(--text); background:rgba(255,255,255,.03)}
+    .hero{
+      display:grid; grid-template-columns: 1.25fr .75fr; gap:18px; align-items:stretch;
+    }
+    @media (max-width: 900px){ .hero{grid-template-columns:1fr} }
+    .card{
+      background: rgba(16,26,48,.62);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+    h1{margin:0 0 8px; font-size:var(--h1); line-height:1.12}
+    .subtitle{color:var(--muted); margin:0 0 10px}
+    .loc{color:var(--muted); font-size:14px; margin:0 0 14px}
+    .row{display:flex; gap:16px; align-items:center}
+    .avatar{
+      width:84px; height:84px; border-radius:18px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      display:grid; place-items:center;
+      overflow:hidden;
+      flex:0 0 auto;
+    }
+    .avatar img{width:100%; height:100%; object-fit:cover; display:block}
+    .initials{font-weight:800; font-size:32px; color:rgba(231,238,252,.9)}
+    .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    .chip{
+      font-size:13px; font-weight:700; color:rgba(231,238,252,.92);
+      padding:8px 10px; border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+    }
+    .cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px}
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 12px; border-radius:12px; font-weight:750; font-size:14px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(122,167,255,.25), rgba(125,255,207,.14));
+      border-color: rgba(122,167,255,.35);
+    }
+    .btn:hover{background: rgba(255,255,255,.06)}
+    .grid{
+      display:grid; grid-template-columns: 1fr 1fr; gap:18px; margin-top:18px;
+    }
+    @media (max-width: 900px){ .grid{grid-template-columns:1fr} }
+    h2{margin:0 0 10px; font-size:var(--h2)}
+    .list{display:flex; flex-direction:column; gap:12px}
+    .item{
+      padding:14px; border-radius:14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+    }
+    .item b{display:block; margin-bottom:4px}
+    .meta{color:var(--muted); font-size:13px}
+    footer{
+      margin-top:28px; color:var(--muted); font-size:13px;
+      display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;
+      padding-top:18px; border-top:1px solid var(--line);
+    }
+    .small{font-size:14px; color:rgba(231,238,252,.92)}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span> Ajay Anand</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="card">
+        <div class="row">
+          <div class="avatar" aria-label="Profile photo">
+            <!-- If you have a higher-res headshot, replace the src below -->
+            <img src="https://lh3.googleusercontent.com/a/ACg8ocJYKGsgDAX08zAZ0uEcRgLrMob4wBQz-HJYVFwyId05XdYwKw=s256-c"
+                 alt="Ajay Anand headshot"
+                 onerror="this.remove(); document.getElementById('initials').style.display='grid';" />
+            <div id="initials" class="initials" style="display:none;">A</div>
+          </div>
+          <div>
+            <h1>Ajay Anand, PhD</h1>
+            <p class="subtitle">Professor of Data Science | Deputy Director, Goergen Institute for Data Science & AI</p>
+            <p class="loc">Rochester, NY, USA</p>
+          </div>
+        </div>
+
+        <div id="about" class="small">
+          <p style="margin:0 0 10px;">
+            Ajay Anand leads data science education and experiential learning at the Goergen Institute for Data Science & AI,
+            where he oversees the academic program and industry partnerships. His background includes over a decade in medical
+            imaging R&amp;D at Carestream Health and Philips Research, with 40+ patents and 35+ publications.
+          </p>
+          <p style="margin:0;">
+            Ajay’s interests span time-series modeling, predictive analytics, and biomedical data science. He earned his PhD and MS
+            in Electrical Engineering from the University of Washington and an MS in Biomedical Engineering from the University of Texas.
+          </p>
+        </div>
+
+        <div class="chips" aria-label="Key areas" id="research">
+          <span class="chip">Healthcare AI</span>
+          <span class="chip">Machine/Deep Learning</span>
+          <span class="chip">Generative AI</span>
+          <span class="chip">Computational Ultrasound</span>
+          <span class="chip">Time-Series Modeling</span>
+        </div>
+
+        <div class="cta">
+          <!-- Replace these placeholders with your real links -->
+          <a class="btn primary" href="#" onclick="alert('Add your CV/Resume link here'); return false;">Download CV</a>
+          <a class="btn" href="#" onclick="alert('Add your LinkedIn link here'); return false;">LinkedIn</a>
+          <a class="btn" href="https://ajayanand.faculty.bio/" target="_blank" rel="noopener">Original site</a>
+        </div>
+      </div>
+
+      <aside class="card" aria-label="Research interests">
+        <h2>Research interests</h2>
+        <div class="list">
+          <div class="item">
+            <b>Data analytics, machine/deep learning, and Generative AI for healthcare</b>
+          </div>
+          <div class="item">
+            <b>AI-enabled computational imaging for medical ultrasound</b>
+          </div>
+          <div class="item">
+            <b>Generative models for digital health</b>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="grid">
+      <div class="card" id="publications">
+        <h2>Selected publications / IP</h2>
+        <div class="meta" style="margin-bottom:10px;">
+          A short selection shown here; link out to the full list.
+        </div>
+        <div class="list">
+          <div class="item">
+            <b>Unsupervised learning to identify symptom clusters in older adults undergoing chemotherapy</b>
+            <div class="meta">Journal of Geriatric Oncology · 2025</div>
+          </div>
+          <div class="item">
+            <b>Changes in availability of and prices for shoppable services at US News and World Report honor roll hospitals: a longitudinal cross-sectional study</b>
+            <div class="meta">Journal of General Internal Medicine · 2023</div>
+          </div>
+          <div class="item">
+            <b>System and method for adaptive ablation and therapy based on elastography monitoring</b>
+            <div class="meta">Document · 2023</div>
+          </div>
+          <div class="item">
+            <b>The COVID-19 pandemic and mental health concerns on Twitter in the United States</b>
+            <div class="meta">Health Data Science · 2022</div>
+          </div>
+          <div class="item">
+            <b>Reviewer recommendations using document vector embeddings and a publisher database: Implementation and evaluation</b>
+            <div class="meta">IEEE Access · 2022</div>
+          </div>
+        </div>
+
+        <div class="cta" style="margin-top:14px;">
+          <a class="btn" href="https://ajayanand.faculty.bio/" target="_blank" rel="noopener">View full publications list</a>
+          <!-- Optional: add Google Scholar / ORCID when you share the links -->
+          <a class="btn" href="#" onclick="alert('Add your Google Scholar link here'); return false;">Google Scholar</a>
+          <a class="btn" href="#" onclick="alert('Add your ORCID link here'); return false;">ORCID</a>
+        </div>
+      </div>
+
+      <div class="card" id="teaching">
+        <h2>Teaching</h2>
+        <div class="list">
+          <div class="item">
+            <b>Time Series Analysis</b>
+            <div class="meta">University of Rochester · 2019–present</div>
+            <div class="small">
+              Covers time-series characterization and preprocessing; smoothing; trend/seasonality; AR/ARIMA; and deep learning architectures.
+              Students complete projects using Python-based modeling tools.
+            </div>
+          </div>
+          <div class="item">
+            <b>Data Science Capstone / Practicum (Graduate and Undergraduate)</b>
+            <div class="meta">University of Rochester · 2017–present</div>
+            <div class="small">
+              Team-based, real-world projects with industry/medicine/government datasets; emphasizes problem formulation, methods selection,
+              and communication via a final paper.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" style="margin-top:18px;">
+      <div class="card" id="contact">
+        <h2>Contact</h2>
+        <div class="list">
+          <div class="item">
+            <b>Email</b>
+            <div class="meta">
+              <!-- Replace with your real email -->
+              <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a>
+            </div>
+          </div>
+          <div class="item">
+            <b>Location</b>
+            <div class="meta">Rochester, NY, USA</div>
+          </div>
+          <div class="item">
+            <b>Profiles</b>
+            <div class="meta">Add LinkedIn / Scholar / ORCID links in the buttons above.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Notes</h2>
+        <div class="small">
+          If you share your (1) CV PDF link, (2) LinkedIn, and (3) Google Scholar/ORCID,
+          I will wire them in and remove the placeholder alerts.
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> Ajay Anand</div>
+      <div>Single-file site (easy to host on GitHub Pages / Netlify).</div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
